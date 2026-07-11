@@ -1,0 +1,16 @@
+{
+    "app": {
+        "title": "Yellow Crocodile"
+    },
+
+    "button": {
+        "ok": "OK",
+        "cancel": "Cancel"
+    },
+
+    "menu": {
+        "file": "File",
+        "edit": "Edit",
+        "help": "Help"
+    }
+}

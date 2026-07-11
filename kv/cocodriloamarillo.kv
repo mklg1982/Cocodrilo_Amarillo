@@ -1,0 +1,18 @@
+#:import tr core.translator.tr
+#:import Loader core.loader.Loader
+
+BoxLayout:
+
+    orientation: "vertical"
+
+    Label:
+        text: tr("app.title")
+
+    Button:
+        text: tr("button.ok")
+
+    Button:
+        text: tr("button.cancel")
+
+    Image:
+        source: Loader.image("logo.png")

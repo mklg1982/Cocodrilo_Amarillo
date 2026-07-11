@@ -1,0 +1,19 @@
+{
+    "app": {
+        "title": "Cocodrilo Amarillo"
+    },
+
+    "button": {
+        "ok": "Aceptar",
+        "cancel": "Cancelar"
+    },
+
+    "menu": {
+        "file": "Archivo",
+        "edit": "Editar"
+    },
+
+    "hello": {
+        "user": "Hola {name}"
+    }
+}
